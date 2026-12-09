@@ -1,20 +1,20 @@
 {
-  "name": "apig_wsgi",
-  "package": "apig-wsgi",
-  "version": "1.0.0",
-  "title": "مكتبة apig_wsgi — مكتبة apig_wsgi للغة APL للغة APL",
-  "description": "مكتبة apig_wsgi للغة APL. كلمات عربية للغة APL تلف حزمة apig_wsgi.",
-  "entry": "apig_wsgi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "apig-wsgi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "apig_wsgi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-apig_wsgi"
+ "name": "apig_wsgi",
+ "package": "apig-wsgi",
+ "version": "1.0.0",
+ "title": "مكتبة apig_wsgi للغة APL",
+ "description": "مكتبة apig_wsgi للغة APL. كلمات عربية للغة APL تلف حزمة apig_wsgi.",
+ "entry": "apig_wsgi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "apig-wsgi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "apig_wsgi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-apig_wsgi"
 }
